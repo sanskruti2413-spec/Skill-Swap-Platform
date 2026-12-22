@@ -1,10 +1,10 @@
-Grocery Store Management System
+# Grocery Store Management System
 
-Project Description
+## Project Description
 
 Grocery Store Management System is a web-based application that helps manage grocery products, customer details, and billing operations easily. It reduces manual work and makes grocery store management simple and efficient.
 
-Technologies Used
+-Technologies Used
 
 - HTML
 - CSS
@@ -12,7 +12,7 @@ Technologies Used
 - Flask
 - MySQL
 
-Project Page Flow
+-Project Page Flow
 
 1. Admin Registration Page
 2. Admin Login Page
@@ -23,7 +23,7 @@ Project Page Flow
 7. View Bill Page
 8. Print Bill Page
 
-User Stories
+-User Stories
 
 US-01: 
 
